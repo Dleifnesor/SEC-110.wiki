@@ -1,11 +1,11 @@
 Malware --
-software designed to interfere with a computers noemal functions and can be used to commit an unwanted function
+software designed to interfere with a computers normal functions and can be used to commit an unwanted function
 
 Ransomware--
 software designed to extort money from victims in exchange for their endpoint device being restored to a normal state (both blocking ransomware and locking ransomware)
 
 Keyloggers --
-a software that sikently captures keystrokes and sends them to a separate device
+a software that silently captures keystrokes and sends them to a separate device
 
 there are also hardware keyloggers that plug into the keyboard and devices
 
@@ -25,7 +25,7 @@ native services and processes that are part of the OS to avoid detection and
 carry out its attacks
 − It does not infect a file, instead the code is loaded directly in the computer’s
 random access memory (RAM)
-• Advantages of a fileless virus over a file-based virus include the following:
+• Advantages of a file-less virus over a file-based virus include the following:
 − Easy to infect, extensive control, persistent, difficult to detect, difficult to
 defend against
 
