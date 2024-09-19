@@ -63,3 +63,4 @@ malware on the device
 • A backdoor gives access to a computer, program, or service that circumvents any normal security protections
 ![image](https://github.com/user-attachments/assets/5161cee1-4397-4714-b54b-ba6282a932bb)
 
+there are many ways to find out if your network has been compromised, one of the ways is to have an active network scanner to sniff packets and network traffic, such as a network wide firewall and SOC tools.
