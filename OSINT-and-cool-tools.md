@@ -5,3 +5,6 @@ Database search engine - https://snusbase.com/
 virtual sms and voip - https://www.smspool.net/
 
 RAID calculator - https://www.raid-calculator.com/default.aspx
+
+OSINT dorking github - https://github.com/HellGateCorp/OSINTQUERYTOOL
+
