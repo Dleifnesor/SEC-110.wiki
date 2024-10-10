@@ -42,3 +42,20 @@ The Discretionary Access Control (DAC) scheme is the least restrictive, where ev
 
 ***
 
+MAC - Mandatory access control scheme - Assigns users access controls strictly according to the custodian's desire
+
+The following two key elements to MAC
+
+-Labels- every entity is assigned a classification label
+
+-Levels- a hierarchy based on the labels is used for objects and subjects
+
+Microsoft uses MIC
+
+***
+
+
+Role-Based Access Control (RBAC) is based on a user’s job function within an organization
+ * The RBAC scheme assigns permissions to particular roles and then assigns users to those roles
+• Rule-Based Access Control is used for managing user access to one or more systems, where business changes may change access rules
+• Attribute-Based Access Control (ABAC) uses more flexible policies that can combine attributes
