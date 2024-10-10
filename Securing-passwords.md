@@ -31,3 +31,9 @@ An access control scheme is a predefined framework, embedded in the software and
 The Discretionary Access Control (DAC) scheme is the least restrictive, where every object has an owner, who has total control over the object
 
 ******(Windows DAC)******
+
+![image](https://github.com/user-attachments/assets/a2a0ebb7-6da7-4a3d-abb4-0ceac2190af2)
+
+
+***
+
