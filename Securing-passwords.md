@@ -62,3 +62,7 @@ Role-Based Access Control (RBAC) is based on a user’s job function within an o
 • Rule-Based Access Control is used for managing user access to one or more systems, where business changes may change access rules
 
 • Attribute-Based Access Control (ABAC) uses more flexible policies that can combine attributes
+
+
+![image](https://github.com/user-attachments/assets/93d55054-83a3-4966-a8e6-9de9b4283fc6)
+
