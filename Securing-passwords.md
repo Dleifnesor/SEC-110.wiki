@@ -5,6 +5,7 @@ Password reuse should be prohibited
 Password age should be set to 1
 
 
+
 SSO - Single sign on
 
 identity management - using a single authentication credential shared across multiple networks
@@ -18,6 +19,8 @@ Tech for SSO - Security Assertion Markup Language **(SAML)** and Lightweight Dir
 SAML is an SML standard that allows secure web domains to exchange user authentication data and authorization data
 
 
+
+
 Secure authentication technologies
 
 - Oauth
@@ -29,6 +32,8 @@ Secure authentication technologies
 An access control scheme is a predefined framework, embedded in the software and hardware that admins can use for controlling access
 
 The Discretionary Access Control (DAC) scheme is the least restrictive, where every object has an owner, who has total control over the object
+
+***
 
 ******(Windows DAC)******
 
