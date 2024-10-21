@@ -42,3 +42,24 @@ that point to malicious sites
 
 − DNS hijacking has the advantage of redirecting all users accessing the server
 − Attackers attempt to exploit a protocol flaw and convince the authentic DNS server to accept fraudulent DNS entries sent from the attackers’ DNS server
+
+
+***
+
+
+DOS and DDOS
+
+A denial of service (DoS) attack is a deliberate attempt to prevent authorized users from accessing a system by overwhelming it with requests
+• Most DoS attacks today are distributed denial of service (DDoS), which uses hundreds or thousands of devices flooding the server with requests
+• The devices participating in a DDoS attack are infected and controlled by threat actors so that users are completely unaware that their endpoints are part of a DDoS attack
+
+METHODS:
+
+There are two means by which attackers can generate data to overwhelm a system
+
+using large numbers of compromised devices
+and/or
+Use amplified attacks (reflection attacks) where threat actors attack a misconfigured Internet device or service in such a way that causes the device or service to reflect and generate an even larger payload at the ultimate target
+
+***
+
