@@ -63,3 +63,37 @@ Use amplified attacks (reflection attacks) where threat actors attack a misconfi
 
 ***
 
+POWERSHELL
+
+Some network attacks come from malicious software code and scripts
+
+Powershell allows attackers to inject code from the powershell environment in other processes without storing any malicious files on the drive.
+
+***
+
+VISUAL BASIC
+
+ VBA is an event driven Microsoft programming language
+
+VBA allows developers to automate processes that would normally require a lot of steps
+
+VBA is most often used to create macros, which are used to automate a complex task or a repeated series of tasks
+
+***
+
+PYTHON
+
+Python is a programming language that can run on several OS platforms
+
+BEST PRACTICES FOR PYTHON
+
+1. Use the latest version of Python
+2. Stay current on vulnerabilities within Python
+3. Be care when formatting strings in Python
+4. Download only vetted Python libraries
+
+BASH
+Bash is the command language interpreter for the Linux/UNIX OS
+• Bash scripting is using Bash to create a script
+• Exploits have taken advantage of vulnerabilities in Bash
+− For example, one vulnerability allowed attackers to remotely attach a malicious executable file to a variable that is executed when Bash is invoked
