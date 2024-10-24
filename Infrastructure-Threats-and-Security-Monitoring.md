@@ -97,3 +97,27 @@ Bash is the command language interpreter for the Linux/UNIX OS
 • Bash scripting is using Bash to create a script
 • Exploits have taken advantage of vulnerabilities in Bash
 − For example, one vulnerability allowed attackers to remotely attach a malicious executable file to a variable that is executed when Bash is invoked
+
+
+***
+
+MAC spoofing and MAC flooding
+
+In a MAC cloning attack, a threat actor finds a valid MAC address of a device connected to a switch and using their own device spoofing the same MAC address to reroute the traffic that would have gone to the intended device.
+
+
+***
+***
+
+SECURITY MONITORING
+
+Anomaly based monitoring: a secured baseline reading is taken and is used in comparison of current activity, It alerts the Admin if they deviate from the norm
+
+
+Behavior-based monitoring uses the “normal” processes and actions as the standard
+− It continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions
+
+Heuristic monitoring
+
+
+![image](https://github.com/user-attachments/assets/c0231953-b1ae-4034-b7a4-f6f27c6c3c46)
