@@ -18,3 +18,65 @@ Cloud computing Cost savings is due to the following factors:
 
 > -Resiliency (as these services are hosted in datacenters that have the backing of large corporations, they are more secure)
 
+
+***
+## Types of Clouds
+
+there are many different types of clouds, their configurations and security ranging
+
+> Public cloud - services and infrastructure are offered to all users with access provided remotely through the internet
+
+> Community cloud - A cloud that is only open to specific organizations that have common concerns
+
+> Private cloud - Created, maintained, and only accessible through a private network (could be accessible through a VPN)
+
+> Hybrid cloud - a combination of public and private clouds
+
+(an example of a decentralized cloud)
+
+![image](https://github.com/user-attachments/assets/7dfd49a9-2f82-4a78-9082-241cbb493b9a)
+
+
+***
+
+## Cloud locations
+
+
+**On-premises **
+
+Computing resources located on the campus of the organization
+
+Desktop computer, local area network, data center
+
+
+
+Off-premises 
+
+A computing resource hosted and supported by a third party
+
+Remote backup facility
+
+
+
+Fog 
+
+A decentralized computing infrastructure in which data, compute capabilities, storage, and applications are located between the data source and the cloud
+
+Automated guided vehicles on an industrial shop floor
+
+
+
+Edge 
+
+Computing that is performed at or very near to the source of data instead of relying on the cloud or on-prem for processing
+
+Internet of Things device
+
+
+
+Cloud 
+
+A remote facility for computing 
+
+Artificial intelligence processing engine
+
