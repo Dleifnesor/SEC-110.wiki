@@ -16,3 +16,5 @@ Cloud computing Cost savings is due to the following factors:
 
 > -On demand (the user can make changes to the backend instantly without the drawback of taking their service offline to add resources)
 
+> -Resiliency (as these services are hosted in datacenters that have the backing of large corporations, they are more secure)
+
