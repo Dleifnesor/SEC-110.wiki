@@ -42,7 +42,7 @@ there are many different types of clouds, their configurations and security rang
 ## Cloud locations
 
 
-**On-premises **
+### On-premises
 
 Computing resources located on the campus of the organization
 
@@ -52,7 +52,7 @@ Desktop computer, local area network, data center
 ***
 
 
-Off-premises 
+### Off-premises 
 
 A computing resource hosted and supported by a third party
 
@@ -62,7 +62,7 @@ Remote backup facility
 ***
 
 
-Fog 
+### Fog 
 
 A decentralized computing infrastructure in which data, compute capabilities, storage, and applications are located between the data source and the cloud
 
@@ -72,7 +72,7 @@ Automated guided vehicles on an industrial shop floor
 ***
 
 
-Edge 
+### Edge 
 
 Computing that is performed at or very near to the source of data instead of relying on the cloud or on-prem for processing
 
@@ -82,7 +82,7 @@ Internet of Things device
 ***
 
 
-Cloud 
+### Cloud 
 
 A remote facility for computing 
 
