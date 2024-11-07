@@ -7,6 +7,8 @@ Cloud computing is a model for enabling convenient, on demand network access to 
 (the companies that offer cloud computing services are called 'Cloud Service Providers')
 
 
+***
+
 
 Cloud computing Cost savings is due to the following factors:
 
