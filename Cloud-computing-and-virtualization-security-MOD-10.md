@@ -24,6 +24,9 @@ Cloud computing Cost savings is due to the following factors:
 ***
 ## Types of Clouds
 
+![image](https://github.com/user-attachments/assets/479436ab-8163-422d-88b3-57bb0aaae81b)
+
+
 there are many different types of clouds, their configurations and security ranging
 
 > Public cloud - services and infrastructure are offered to all users with access provided remotely through the internet
