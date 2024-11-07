@@ -49,6 +49,8 @@ Computing resources located on the campus of the organization
 Desktop computer, local area network, data center
 
 
+***
+
 
 Off-premises 
 
@@ -56,6 +58,8 @@ A computing resource hosted and supported by a third party
 
 Remote backup facility
 
+
+***
 
 
 Fog 
@@ -65,6 +69,8 @@ A decentralized computing infrastructure in which data, compute capabilities, st
 Automated guided vehicles on an industrial shop floor
 
 
+***
+
 
 Edge 
 
@@ -73,6 +79,8 @@ Computing that is performed at or very near to the source of data instead of rel
 Internet of Things device
 
 
+***
+
 
 Cloud 
 
@@ -80,3 +88,5 @@ A remote facility for computing
 
 Artificial intelligence processing engine
 
+
+***
