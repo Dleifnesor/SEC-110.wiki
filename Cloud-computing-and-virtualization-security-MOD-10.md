@@ -120,3 +120,41 @@ Insecure APIs >While APIs help cloud customers customize their PaaS by providing
 Compliance regulations > Maintaining compliance requires that an organization know where their data is, who can access it, and how it is protected, but this can be difficult in an opaque cloud system where the transparency is lacking
 
 System vulnerabilities >A cloud infrastructure is prone to system vulnerabilities due to complex networks and multiple third-party platforms
+
+
+***
+
+## Virtualization
+
+Virtualization is used to consolidate multiple physical servers into VMs that can run on a single physical computer
+
+• The VM monitor program is called a hypervisor, which manages the VM operating systems
+
+• There are two types of hypervisors:
+
+− Type I – run directly on the computer’s hardware instead of the underlying OS
+
+− Type II – run on the host OS, much like an application
+
+![image](https://github.com/user-attachments/assets/903a70a3-4212-45de-a137-a156a105dd14)
+
+### Advantages of Virtualization
+• New virtual server machines can be made available (host availability), and resources can easily be expanded or contracted as needed (host elasticity)
+• Virtualization can reduce costs
+− Fewer physical computers must be purchased and maintained
+• It can provide uninterrupted server access to users
+− Virtualization supports live migration, which allows a virtual machine to be moved to a different physical computer with no impact to users
+
+
+***
+
+### containers
+
+A container holds only the necessary OS components that are needed for that specific application to run
+
+− It reduces the necessary hard drive storage space and RAM needed
+
+− It allows for containers to start more quickly because the OS does not have to be started
+
+• A common application of virtualization is virtual desktop infrastructure (VDI), which is the process of running a user desktop inside a remote VM that resides on a server
+
