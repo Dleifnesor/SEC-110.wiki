@@ -148,7 +148,7 @@ Virtualization is used to consolidate multiple physical servers into VMs that ca
 
 ***
 
-### containers
+### Containers
 
 A container holds only the necessary OS components that are needed for that specific application to run
 
@@ -157,4 +157,27 @@ A container holds only the necessary OS components that are needed for that spec
 − It allows for containers to start more quickly because the OS does not have to be started
 
 • A common application of virtualization is virtual desktop infrastructure (VDI), which is the process of running a user desktop inside a remote VM that resides on a server
+
+**Infrastructure as Code**
+
+A software-defined network (SDN) virtualizes parts of the physical network so that it can be more quickly and easily reconfigured
+
+− This is accomplished by separating the control plane from the data plane
+
+• If traffic needs to flow through the network:
+
+− It receives permission from the SDN controller, which verifies the communication is permitted by the network policy of the enterprise
+
+− Once approved, the SDN controller computes a route for the flow to take and adds an entry for that flow in each of the switches along the path
+
+### Security concerns for virtual environments
+
+Test latest security updates by downloading on a virtual machine before installing on production computers
+
+− A snapshot of a particular state of a virtual machine can be saved for later use
+
+− Testing the existing security configuration (security control testing) can be performed using a simulated network environment
+
+− VMs can promote security segregation and isolation
+
 
